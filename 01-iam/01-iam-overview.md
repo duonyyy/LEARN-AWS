@@ -20,11 +20,11 @@ Hãy tưởng tượng về một tòa nhà công ty:
 
 ```mermaid
 graph TD
-    User[IAM User (Nhân viên)] -->|Đăng nhập| Authn[Authentication (Xác thực)]
-    Authn -->|Yêu cầu truy cập S3| Authz[Authorization (Phân quyền)]
-    Authz -->|Kiểm tra Policy| Policy{Policy (Luật)}
-    Policy -->|Allow| S3[Truy cập S3 Bucket]
-    Policy -->|Deny| Block[Chặn truy cập]
+    User["IAM User (Nhân viên)"] -->|Đăng nhập| Authn["Authentication (Xác thực)"]
+    Authn -->|Yêu cầu truy cập S3| Authz["Authorization (Phân quyền)"]
+    Authz -->|Kiểm tra Policy| Policy{"Policy (Luật)"}
+    Policy -->|Allow| S3["Truy cập S3 Bucket"]
+    Policy -->|Deny| Block["Chặn truy cập"]
 ```
 
 ## 2. Best Practices (Quy tắc vàng)
